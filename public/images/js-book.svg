@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+        <rect x="20" y="10" width="60" height="80" rx="2" fill="#fcc419"/>
+        <rect x="25" y="10" width="5" height="80" fill="#e67700"/>
+        <text x="65" y="75" font-family="Arial" font-size="24" font-weight="bold" fill="#333">JS</text>
+    </svg>
